@@ -9,13 +9,13 @@ readme = "README.md"
 python = "^3.11"
 pyyaml = "^6.0.4"
 jsonschema = "^4.25.0"
-fastapi = "^0.165.0"
-uvicorn = { extras = ["standard"], version = "^0.54.0" }
+fastapi = "^0.165.1"
+uvicorn = { extras = ["standard"], version = "^0.55.0" }
 
 [tool.poetry.group.test.dependencies]
 pytest = "^9.2.0"
 httpx = "^0.29.0"
-coverage = "^7.17.5"
+coverage = "^7.18.0"
 
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.17.6"
